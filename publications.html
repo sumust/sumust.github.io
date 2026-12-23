@@ -4,8 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
-  <title>Publications - Lain Mustafaoglu</title>
-  <meta name="description" content="Full list of publications by Lain Mustafaoglu.">
+
+  <title>Publications | Lain Su Mustafaoglu</title>
+
+  <meta name="description" content="Research publications by Lain Su Mustafaoglu (Zelal Su Mustafaoglu), PhD student at UT Austin.">
 
   <style>
     body{background:#080808;color:#fff;font-family:"Space Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0}
@@ -18,132 +20,457 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    nav a[aria-current="page"] {
+      background: #4ae04a;
+      color: #080808;
+    }
+
+    .page-header {
+      padding-bottom: 0;
+    }
+
+    .page-header h1 {
+      font-size: clamp(1.6rem, 4vw, 2rem);
+      line-height: 1.2;
+      margin-bottom: .6rem;
+    }
+
+    .page-header p {
+      font-size: .95rem;
+      color: #dedede;
+    }
+
+    .page-header a {
+      color: #c699ef;
+    }
+
+    .page-header a:hover {
+      color: #e5caff;
+    }
+
+    .pub-filters.container,
+    .pub-list-section.container {
+      padding-inline: 1.5rem;
+    }
+
+    .pub-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      line-height: 1.4;
+      color: #4ae04a;
+      margin-bottom: .35rem;
+    }
+
+    .pub-authors {
+      color: #dedede;
+      font-size: .92rem;
+      line-height: 1.6;
+      margin-bottom: .25rem;
+    }
+
+    .pub-authors strong {
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .pub-venue {
+      color: #bababa;
+      font-size: .87rem;
+      font-style: italic;
+      margin-bottom: .6rem;
+    }
+
+    .pub-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+    }
+
+    .pub-links a {
+      color: #c699ef;
+      font-size: .85rem;
+      font-weight: 500;
+    }
+
+    .pub-links a:hover {
+      color: #e5caff;
+    }
+
+    .publication-card {
+      scroll-margin-top: 2rem;
+    }
+
+    .publication-card:target {
+      border-color: #4ae04a;
+    }
+
+    .year-group + .year-group {
+      margin-top: 2rem;
+    }
+
+    .pub-year-heading {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #4ae04a;
+    }
+
+    .filter-btn.active {
+      background: #4ae04a;
+      border-color: #4ae04a;
+      color: #080808;
+    }
+
+    .filter-btn.active:hover {
+      color: #080808;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid #4ae04a;
+      outline-offset: 3px;
+    }
+
+    @media (max-width: 440px) {
+      nav {
+        padding-inline: 1rem;
+      }
+
+      nav ul li a {
+        padding-inline: 2.6vw;
+      }
+
+      .page-header,
+      .pub-filters.container,
+      .pub-list-section.container {
+        padding-inline: 1rem;
+      }
+
+      .publication-card {
+        padding: .9rem;
+      }
+
+      .pub-title {
+        font-size: 1rem;
+      }
+
+      .pub-authors {
+        font-size: .87rem;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-  <nav>
+  <nav aria-label="Main">
     <ul id="nav-menu">
       <li><a href="index.html">home</a></li>
       <li><a href="cv.pdf" target="_blank" rel="noopener">cv</a></li>
-      <li><a href="publications.html" class="active">research</a></li>
+      <li><a href="publications.html" aria-current="page">research</a></li>
       <li><a href="blog.html">blog</a></li>
     </ul>
   </nav>
 
-  <header class="page-header">
-    <div class="container">
+  <main>
+
+    <header class="page-header">
       <h1>Publications</h1>
-      <p>Research publications, organized by year.</p>
-    </div>
-  </header>
 
-  <section class="pub-filters">
-    <div class="container">
-      <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="conference">Conference</button>
-        <button class="filter-btn" data-filter="journal">Journal</button>
-        <button class="filter-btn" data-filter="preprint">Preprint</button>
-      </div>
-    </div>
-  </section>
+      <p>
+        See also my
+        <a href="https://scholar.google.com/citations?user=V3RmTsYAAAAJ&amp;hl=en"
+           target="_blank" rel="noopener">Google Scholar</a>.
+      </p>
+    </header>
 
-  <section class="pub-list-section">
-    <div class="container">
+    <div class="pub-filters container" hidden>
 
-      <h2 class="pub-year-heading">2026</h2>
+      <div class="filter-bar" role="group" aria-label="Filter publications">
 
-      <div class="publication-card" data-type="preprint">
-        <div class="pub-type-badge preprint">Preprint</div>
-        <h3 class="pub-title">Optimize Wider, Not Deeper: Consensus Aggregation for Policy Optimization</h3>
-        <p class="pub-authors"><strong>Z. Mustafaoglu</strong>, K. Pingali, R. Miikkulainen</p>
-        <p class="pub-venue">arXiv:2603.12596, 2026</p>
-        <div class="pub-links">
-          <a href="https://arxiv.org/abs/2603.12596"><i class="fa-solid fa-link"></i> arXiv</a>
-        </div>
-      </div>
+        <button class="filter-btn active"
+                data-filter="all"
+                aria-pressed="true">
+          All
+        </button>
 
-      <div class="publication-card" data-type="conference">
-        <div class="pub-type-badge conference">Conference</div>
-        <h3 class="pub-title">Flashlight: PyTorch Compiler Extensions to Accelerate Attention Variants</h3>
-        <p class="pub-authors">B. You, I. Wang, <strong>Z. Mustafaoglu</strong>, A. Jangda, A. Moreira, R. Dathathri, D. Mahajan, K. Pingali</p>
-        <p class="pub-venue">Conference on Machine Learning and Systems (MLSys), 2026</p>
-        <div class="pub-links">
-          <a href="https://arxiv.org/pdf/2511.02043"><i class="fa-solid fa-link"></i> arXiv</a>
-        </div>
-      </div>
+        <button class="filter-btn"
+                data-filter="conference"
+                aria-pressed="false">
+          Conference
+        </button>
 
-      <h2 class="pub-year-heading">2025</h2>
+        <button class="filter-btn"
+                data-filter="journal"
+                aria-pressed="false">
+          Journal
+        </button>
 
-      <div class="publication-card" data-type="conference">
-        <div class="pub-type-badge conference">Conference</div>
-        <h3 class="pub-title">Evolutionary Policy Optimization</h3>
-        <p class="pub-authors"><strong>Z. Mustafaoglu</strong>, K. Pingali, R. Miikkulainen</p>
-        <p class="pub-venue">Genetic and Evolutionary Computation Conference (GECCO), 2025</p>
-        <div class="pub-links">
-          <a href="https://dl.acm.org/doi/10.1145/3712255.3726711"></i>Paper</a>
-        </div>
-      </div>
+        <button class="filter-btn"
+                data-filter="preprint"
+                aria-pressed="false">
+          Preprint
+        </button>
 
-      <div class="publication-card" data-type="journal">
-        <div class="pub-type-badge journal">Journal</div>
-        <h3 class="pub-title">Using Hybrid Transformer and Convolutional Neural Network for Malware Detection in Internet of Things Firmware</h3>
-        <p class="pub-authors">Y. Guo, <strong>Z. Mustafaoglu</strong>, C. Du, H. Garg, D. Koundal</p>
-        <p class="pub-venue">International Journal of Pattern Recognition and Artificial Intelligence (IJPRAI), 2025</p>
-        <div class="pub-links">
-        </div>
-      </div>
-
-      <h2 class="pub-year-heading">2022</h2>
-
-      <div class="publication-card" data-type="journal">
-        <div class="pub-type-badge journal">Journal</div>
-        <h3 class="pub-title">Spam Detection Using Bidirectional Transformers and Machine Learning Classifier Algorithms</h3>
-        <p class="pub-authors">Y. Guo, <strong>Z. Mustafaoglu</strong>, D. Koundal</p>
-        <p class="pub-venue">Journal of Computational and Cognitive Engineering (JCCE), 2022</p>
-        <div class="pub-links">
-          <a href="https://doi.org/10.47852/bonviewJCCE2202192"><i class="fa-solid fa-link"></i> DOI</a>
-        </div>
-      </div>
-
-      <div class="publication-card" data-type="journal">
-        <div class="pub-type-badge journal">Journal</div>
-        <h3 class="pub-title">LSTM-Based Analysis of Company Sentiments Regarding Cryptocurrencies</h3>
-        <p class="pub-authors"><strong>Z. Mustafaoglu</strong>, N. Bogumill, A. Jumah</p>
-        <p class="pub-venue">Metamorphosis, 2022</p>
-        <div class="pub-links">
-        </div>
       </div>
 
     </div>
-  </section>
+
+    <div class="pub-list-section container">
+
+      <!-- 2026 -->
+
+      <div class="year-group">
+
+        <h2 class="pub-year-heading">2026</h2>
+
+        <article class="publication-card"
+                 data-type="preprint"
+                 id="jaxaht">
+
+          <h3 class="pub-title">
+            JaxAHT: A JAX-Based Library for Ad Hoc Teamwork
+          </h3>
+
+          <p class="pub-authors">
+            C. Wang, R. Fernandez,
+            <strong>Z. S. Mustafaoglu</strong>,
+            M. Kundan, J. Cui, L. Xiao, Z. Wang,
+            D. Y. Shi, A. Madhan, J. Liu,
+            A. Rahman, P. Stone
+          </p>
+
+          <p class="pub-venue">
+            arXiv:2609.13716, 2026
+          </p>
+
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2609.13716">Paper</a>
+            <a href="https://arxiv.org/pdf/2609.13716">PDF</a>
+            <a href="https://larg.github.io/jax-aht/">Project</a>
+            <a href="https://github.com/LARG/jax-aht">Code</a>
+          </div>
+
+        </article>
+
+        <article class="publication-card"
+                 data-type="preprint"
+                 id="capo">
+
+          <h3 class="pub-title">
+            Optimize Wider, Not Deeper: Consensus Aggregation for Policy Optimization
+          </h3>
+
+          <p class="pub-authors">
+            <strong>Z. S. Mustafaoglu</strong>,
+            S. Lee, E. Balachandar,
+            R. Miikkulainen, K. Pingali
+          </p>
+
+          <p class="pub-venue">
+            arXiv:2603.12596, 2026
+          </p>
+
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2603.12596">Paper</a>
+            <a href="https://arxiv.org/pdf/2603.12596">PDF</a>
+          </div>
+
+        </article>
+
+      </div>
+
+      <!-- 2025 -->
+
+      <div class="year-group">
+
+        <h2 class="pub-year-heading">2025</h2>
+
+        <article class="publication-card"
+                 data-type="conference"
+                 id="epo">
+
+          <h3 class="pub-title">
+            Evolutionary Policy Optimization
+          </h3>
+
+          <p class="pub-authors">
+            <strong>Z. S. Mustafaoglu</strong>,
+            K. Pingali, R. Miikkulainen
+          </p>
+
+          <p class="pub-venue">
+            Proceedings of the Genetic and Evolutionary Computation
+            Conference Companion (GECCO), 2025
+          </p>
+
+          <div class="pub-links">
+            <a href="https://doi.org/10.1145/3712255.3726711">ACM</a>
+            <a href="https://arxiv.org/abs/2504.12568">arXiv</a>
+            <a href="https://arxiv.org/pdf/2504.12568">PDF</a>
+          </div>
+
+        </article>
+
+        <article class="publication-card"
+                 data-type="journal"
+                 id="iot">
+
+          <h3 class="pub-title">
+            Using Hybrid Transformer and Convolutional Neural Network
+            for Malware Detection in Internet of Things
+          </h3>
+
+          <p class="pub-authors">
+            Y. Guo, C. Du,
+            <strong>Z. S. Mustafaoglu</strong>,
+            A. Sengür, H. Garg, K. Polat, D. Koundal
+          </p>
+
+          <p class="pub-venue">
+            International Journal of Pattern Recognition and
+            Artificial Intelligence (IJPRAI), 2025
+          </p>
+
+          <div class="pub-links">
+            <a href="https://doi.org/10.1142/S0218001425500028">Paper</a>
+          </div>
+
+        </article>
+
+      </div>
+
+      <!-- 2023 -->
+
+      <div class="year-group">
+
+        <h2 class="pub-year-heading">2023</h2>
+
+        <article class="publication-card"
+                 data-type="journal"
+                 id="spam">
+
+          <h3 class="pub-title">
+            Spam Detection Using Bidirectional Transformers
+            and Machine Learning Classifier Algorithms
+          </h3>
+
+          <p class="pub-authors">
+            Y. Guo,
+            <strong>Z. Mustafaoglu</strong>,
+            D. Koundal
+          </p>
+
+          <p class="pub-venue">
+            Journal of Computational and Cognitive Engineering (JCCE),
+            2(1), 5–9, 2023
+          </p>
+
+          <div class="pub-links">
+            <a href="https://doi.org/10.47852/bonviewJCCE2202192">Paper</a>
+          </div>
+
+        </article>
+
+      </div>
+
+      <!-- 2022 -->
+
+      <div class="year-group">
+
+        <h2 class="pub-year-heading">2022</h2>
+
+        <article class="publication-card"
+                 data-type="journal"
+                 id="lstm">
+
+          <h3 class="pub-title">
+            LSTM-Based Analysis of Company Sentiments Regarding Cryptocurrencies
+          </h3>
+
+          <p class="pub-authors">
+            <strong>Z. S. Mustafaoglu</strong>,
+            N. Bogumill
+          </p>
+
+          <p class="pub-venue">
+            Metamorphosis, Spring 2022
+          </p>
+
+          <div class="pub-links">
+            <a href="https://www.coplac.org/past-metamorphosis/spring-2022">
+              Journal
+            </a>
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </main>
 
   <footer>
-    <p>&copy; <span id="year"></span> lain mustafaoglu</p>
+    <p>&copy; <span id="year"></span> Lain Su Mustafaoglu</p>
   </footer>
 
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
 
-    document.querySelectorAll('.filter-btn').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        document.querySelectorAll('.filter-btn').forEach(function (b) { b.classList.remove('active'); });
-        btn.classList.add('active');
-        var filter = btn.getAttribute('data-filter');
-        document.querySelectorAll('.publication-card').forEach(function (card) {
-          if (filter === 'all' || card.getAttribute('data-type') === filter) {
-            card.style.display = '';
-          } else {
-            card.style.display = 'none';
-          }
-        });
+    const buttons = document.querySelectorAll('.filter-btn');
+    const groups = document.querySelectorAll('.year-group');
+
+    function filterPublications(filter) {
+
+      for (const button of buttons) {
+        const isActive = button.dataset.filter === filter;
+
+        button.classList.toggle('active', isActive);
+        button.setAttribute('aria-pressed', String(isActive));
+      }
+
+      for (const group of groups) {
+        const cards = group.querySelectorAll('.publication-card');
+
+        for (const card of cards) {
+          card.hidden =
+            filter !== 'all' &&
+            card.dataset.type !== filter;
+        }
+
+        group.hidden =
+          !group.querySelector('.publication-card:not([hidden])');
+      }
+    }
+
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        filterPublications(button.dataset.filter);
       });
+    }
+
+    window.addEventListener('hashchange', () => {
+      const id = window.location.hash.slice(1);
+      const target = document.getElementById(id);
+
+      if (target && target.classList.contains('publication-card')) {
+        filterPublications('all');
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
     });
+
+    document.querySelector('.pub-filters').hidden = false;
   </script>
+
 </body>
 </html>
