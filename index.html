@@ -4,8 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
+
   <title>Lain Su Mustafaoglu</title>
-  <meta name="description" content="Lain Su Mustafaoglu (Zelal Su Mustafaoglu), Computer Science PhD student at UT Austin. Research in ad hoc teamwork, multi-agent reinforcement learning, and humanoid robotics.">
+
+  <meta name="description" content="Lain Su Mustafaoglu (Zelal Su Mustafaoglu), Computer Science PhD student at UT Austin. Research in multi-agent reinforcement learning, ad hoc teamwork, and humanoid robotics.">
 
   <style>
     body{background:#080808;color:#fff;font-family:"Space Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0}
@@ -66,7 +68,7 @@
     }
 
     .selected li {
-      margin-bottom: .85rem;
+      margin-bottom: 1.1rem;
       line-height: 1.4;
     }
 
@@ -79,6 +81,25 @@
       color: #bababa;
       font-size: .87rem;
       margin-top: .18rem;
+    }
+
+    .selected .authors {
+      color: #dedede;
+      font-size: .9rem;
+    }
+
+    .selected .authors strong {
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .selected .authors a {
+      color: #bababa;
+      font-style: italic;
+    }
+
+    .selected .authors a:hover {
+      color: #c699ef;
     }
 
     .selected span {
@@ -123,6 +144,8 @@
 
     @media (max-width: 768px) {
       .content {
+        flex-direction: column;
+        align-items: center;
         gap: 1.5rem;
         margin-top: 1rem;
       }
@@ -175,6 +198,7 @@
   <main class="content">
 
     <div class="sidebar">
+
       <img
         class="profile-photo"
         src="images/lain.svg"
@@ -183,6 +207,7 @@
       >
 
       <div class="social-links">
+
         <a href="https://github.com/sumust" target="_blank" rel="noopener">
           <i aria-hidden="true" class="fa-brands fa-github"></i> GitHub
         </a>
@@ -194,6 +219,7 @@
         <a href="https://scholar.google.com/citations?user=V3RmTsYAAAAJ&amp;hl=en" target="_blank" rel="noopener">
           <i aria-hidden="true" class="fa-solid fa-graduation-cap"></i> Google Scholar
         </a>
+
       </div>
     </div>
 
@@ -203,14 +229,18 @@
 
       <p>
         I'm a CS PhD student at UT Austin, where I work with
-        <a href="https://www.cs.utexas.edu/~pstone/">Prof. Peter Stone</a> in the
+        <a href="https://www.cs.utexas.edu/~pstone/">Prof. Peter Stone</a>
+        in the
         <a href="https://larg.cs.utexas.edu/">Learning Agents Research Group (LARG)</a>.
+        I'm also fortunate to be mentored by
+        <a href="https://carolinewang01.github.io/">Dr. Caroline Wang</a>
+        (Google DeepMind).
       </p>
 
       <p>
         My research interests include multi-agent reinforcement learning (MARL),
-        ad hoc teamwork (AHT), and humanoid robotics. I'm particularly interested in
-        cooperation among learning agents, human-robot teams, and learning
+        ad hoc teamwork (AHT), and humanoid robotics. I'm particularly interested
+        in cooperation among learning agents, human-robot teams, and learning
         general-purpose behaviors for humanoid robots.
       </p>
 
@@ -221,10 +251,13 @@
       </p>
 
       <p>
-        Previously, I completed my MS in Computer Science at UT Austin, where I worked with
-        <a href="https://www.cs.utexas.edu/~risto/">Prof. Risto Miikkulainen</a> on my thesis,
+        Previously, I completed my MS in Computer Science at UT Austin,
+        where I worked with
+        <a href="https://www.cs.utexas.edu/~risto/">Prof. Risto Miikkulainen</a>
+        on my thesis,
         <a href="https://arxiv.org/abs/2504.12568">Evolutionary Policy Optimization</a>.
-        During undergrad, I worked at the intersection of cybersecurity and machine learning.
+        During undergrad, I worked at the intersection of cybersecurity
+        and machine learning.
       </p>
 
       <p>
@@ -239,11 +272,18 @@
           <a href="https://arxiv.org/abs/2609.13716">
             JaxAHT: A JAX-Based Library for Ad Hoc Teamwork
           </a>
+
+          <div class="authors">
+            C. Wang, R. Fernandez,
+            <strong>Z. S. Mustafaoglu</strong>,
+            <a href="publications.html#jaxaht">et al.</a>
+          </div>
+
           <div>
             2026 <span>·</span>
-            <a href="https://arxiv.org/abs/2609.13716" aria-label="JaxAHT paper">Paper</a> /
-            <a href="https://larg.github.io/jax-aht/" aria-label="JaxAHT project">Project</a> /
-            <a href="https://github.com/LARG/jax-aht" aria-label="JaxAHT code">Code</a>
+            <a href="https://arxiv.org/abs/2609.13716">Paper</a> /
+            <a href="https://larg.github.io/jax-aht/">Project</a> /
+            <a href="https://github.com/LARG/jax-aht">Code</a>
           </div>
         </li>
 
@@ -251,9 +291,15 @@
           <a href="https://arxiv.org/abs/2603.12596">
             Optimize Wider, Not Deeper: Consensus Aggregation for Policy Optimization
           </a>
+
+          <div class="authors">
+            <strong>Z. S. Mustafaoglu</strong>
+            <a href="publications.html#capo">et al.</a>
+          </div>
+
           <div>
             2026 <span>·</span>
-            <a href="https://arxiv.org/abs/2603.12596" aria-label="Optimize Wider, Not Deeper paper">Paper</a>
+            <a href="https://arxiv.org/abs/2603.12596">Paper</a>
           </div>
         </li>
 
@@ -261,9 +307,15 @@
           <a href="https://arxiv.org/abs/2504.12568">
             Evolutionary Policy Optimization
           </a>
+
+          <div class="authors">
+            <strong>Z. S. Mustafaoglu</strong>
+            <a href="publications.html#epo">et al.</a>
+          </div>
+
           <div>
             GECCO Companion 2025 <span>·</span>
-            <a href="https://arxiv.org/abs/2504.12568" aria-label="Evolutionary Policy Optimization paper">Paper</a>
+            <a href="https://arxiv.org/abs/2504.12568">Paper</a>
           </div>
         </li>
 
@@ -271,7 +323,22 @@
 
       <a class="all-papers" href="publications.html">All publications →</a>
 
+      <h2><em>interests</em></h2>
+
+      <ul>
+        <li>music (trip hop, metal, rock)</li>
+        <li>motorsports, formula 1, cars </li>
+        <li>games (bioshock, ultimate ninja storm, arkham trilogy, etc.)</li>
+        <li>aviation</li>
+        <li>
+          <a href="https://www.aynrandlexicon.com/lexicon/objectivism.html">
+            objectivism
+          </a>
+        </li>
+      </ul>
+
     </div>
+
   </main>
 
   <footer>
