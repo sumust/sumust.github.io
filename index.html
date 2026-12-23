@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
   <title>Lain Su Mustafaoglu</title>
-  <meta name="description" content="Lain (Zelal Su) Mustafaoglu">
+  <meta name="description" content="Lain Su Mustafaoglu (Zelal Su Mustafaoglu), Computer Science PhD student at UT Austin. Research in ad hoc teamwork, multi-agent reinforcement learning, and humanoid robotics.">
 
   <style>
     body{background:#080808;color:#fff;font-family:"Space Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0}
@@ -21,17 +21,151 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
 
   <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    nav a[aria-current="page"] {
+      background: #4ae04a;
+      color: #080808;
+    }
+
+    .main-body h1 {
+      font-size: clamp(1.6rem, 4vw, 2rem);
+      line-height: 1.2;
+    }
+
+    .main-body h2 {
+      font-size: 1.13rem;
+      font-style: normal;
+      margin-top: 1.4rem;
+    }
+
+    .main-body p {
+      font-weight: 400;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #ebebeb;
+    }
+
+    .main-body a {
+      color: #c699ef;
+      text-underline-offset: 3px;
+    }
+
+    .main-body a:hover {
+      color: #e5caff;
+    }
+
+    .selected {
+      list-style: none;
+      padding: 0;
+    }
+
+    .selected li {
+      margin-bottom: .85rem;
+      line-height: 1.4;
+    }
+
+    .selected li > a {
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .selected div {
+      color: #bababa;
+      font-size: .87rem;
+      margin-top: .18rem;
+    }
+
+    .selected span {
+      margin: 0 .25rem;
+    }
+
+    .all-papers {
+      font-weight: 600;
+    }
+
+    .sidebar .profile-photo {
+      width: 100%;
+      aspect-ratio: 1;
+      height: auto;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .sidebar .social-links {
+      display: flex;
+      flex-direction: column;
+      gap: .3rem;
+    }
+
+    .sidebar .social-links a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .sidebar .social-links a:hover {
+      color: #7ef28b;
+    }
+
+    footer {
+      text-align: center;
+    }
+
+    a:focus-visible {
+      outline: 2px solid #4ae04a;
+      outline-offset: 3px;
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        gap: 1.5rem;
+        margin-top: 1rem;
+      }
+
+      .sidebar {
+        display: flex;
+        width: 100%;
+        gap: 1.1rem;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .sidebar .profile-photo {
+        width: min(31vw, 132px);
+        margin: 0;
+      }
+
+      .sidebar .social-links {
+        align-items: flex-start;
+      }
+
+      .sidebar .social-links a {
+        padding: 0;
+      }
+    }
+
+    @media (max-width: 440px) {
+      nav, .content {
+        padding-inline: 1rem;
+      }
+
+      nav ul li a {
+        padding-inline: 2.6vw;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-  <nav>
+  <nav aria-label="Main">
     <ul id="nav-menu">
-      <li><a href="index.html">home</a></li>
+      <li><a href="index.html" aria-current="page">home</a></li>
       <li><a href="cv.pdf" target="_blank" rel="noopener">cv</a></li>
       <li><a href="publications.html">research</a></li>
       <li><a href="blog.html">blog</a></li>
@@ -39,6 +173,7 @@
   </nav>
 
   <main class="content">
+
     <div class="sidebar">
       <img
         class="profile-photo"
@@ -46,62 +181,106 @@
         alt="Photo of Lain Mustafaoglu"
         onerror="this.style.display='none'"
       >
+
       <div class="social-links">
-        <a href="https://github.com/sumust" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
-        <a href="https://linkedin.com/in/zelalmustafaoglu/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-        <a href="https://scholar.google.com/citations?user=V3RmTsYAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-graduation-cap"></i> Google Scholar</a>
+        <a href="https://github.com/sumust" target="_blank" rel="noopener">
+          <i aria-hidden="true" class="fa-brands fa-github"></i> GitHub
+        </a>
+
+        <a href="https://linkedin.com/in/zelalmustafaoglu/" target="_blank" rel="noopener">
+          <i aria-hidden="true" class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+
+        <a href="https://scholar.google.com/citations?user=V3RmTsYAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+          <i aria-hidden="true" class="fa-solid fa-graduation-cap"></i> Google Scholar
+        </a>
       </div>
     </div>
 
     <div class="main-body">
-      <h1>hi! I'm Lain</h1>
+
+      <h1>Lain Su Mustafaoglu</h1>
 
       <p>
-      I am a first year CS PhD student at UT Austin.</p>
-      <p>
-      I'm interested in multi-agent reinforcement learning, particularly ad hoc teamwork and human-robot teams, as well as RL for robot manipulation and control.
-      </p>
-      <p>
-      During undergrad, I worked at the intersection of cybersecurity and machine learning. I completed
-        my MS thesis at UT Austin on <a href="publications.html">Evolutionary Policy Optimization</a> under the supervision of Dr.
-        Keshav Pingali and Dr. Risto Miikkulainen at UT Austin. In Fall 2025, I helped launch and teach
-        <a href="https://www.cs.utexas.edu/~pingali/CS395TFall25/">a new graduate course</a> on ML for Systems Researchers. 
-        I led the <a href="https://sumust.github.io/mlreadinggroup/">ML/RL reading group</a> at <a href="https://oden.utexas.edu/research/centers-and-groups/center-for-grid-and-distributed-computing/">CDGC</a> from Summer 2024 to Spring 2026.
-      </p>
-      <p>
-        I’ve wanted to build companies for as long as I can remember. 
-        My first incubator was at 15, and in 2022 I founded Medexe, a medical AI startup. 
-        Since then, I’ve been looking for the problem I truly want to obsess over.      
-      </p>
-      <p>
-        I am from Ankara, Turkey. You might also know me as Zelal.
+        I'm a CS PhD student at UT Austin, where I work with
+        <a href="https://www.cs.utexas.edu/~pstone/">Prof. Peter Stone</a> in the
+        <a href="https://larg.cs.utexas.edu/">Learning Agents Research Group (LARG)</a>.
       </p>
 
-      <h2>interests</h2>
-      <ul>
-        <li>music (trip hop, metal, rock)</li>
-        <li>motorsports, formula 1, cars (i daily drive a camaro)</li>
-        <li>games (bioshock, ultimate ninja storm, arkham trilogy, etc.)</li>
-        <li>aviation</li>
-        <li><a href="https://www.aynrandlexicon.com/lexicon/objectivism.html">objectivism</a></li>
-      </ul>
-      <!--
-      <h2>tidbits about me</h2>
-      <ul>
-        <li>favorite movie: Exit Through The Gift Shop</li>
-        <li>favorite book: Atlas Shrugged by Ayn Rand</li>
-        <li>favorite paper: <a href="#">Proximal Policy Optimization Algorithms</a></li>
-      </ul>
+      <p>
+        My research interests include multi-agent reinforcement learning (MARL),
+        ad hoc teamwork (AHT), and humanoid robotics. I'm particularly interested in
+        cooperation among learning agents, human-robot teams, and learning
+        general-purpose behaviors for humanoid robots.
+      </p>
+
+      <p>
+        I lead UT Austin Villa @ Home and
+        <a href="https://irsgroup.isr.tecnico.ulisboa.pt/explor-hodor/">LisTex United</a>
+        in the RoboCup@Home league.
+      </p>
+
+      <p>
+        Previously, I completed my MS in Computer Science at UT Austin, where I worked with
+        <a href="https://www.cs.utexas.edu/~risto/">Prof. Risto Miikkulainen</a> on my thesis,
+        <a href="https://arxiv.org/abs/2504.12568">Evolutionary Policy Optimization</a>.
+        During undergrad, I worked at the intersection of cybersecurity and machine learning.
+      </p>
+
+      <p>
+        I'm originally from Ankara, Turkey. You might also know me as Zelal.
+      </p>
+
+      <h2>Selected Publications</h2>
+
+      <ol class="selected">
+
+        <li>
+          <a href="https://arxiv.org/abs/2609.13716">
+            JaxAHT: A JAX-Based Library for Ad Hoc Teamwork
+          </a>
+          <div>
+            2026 <span>·</span>
+            <a href="https://arxiv.org/abs/2609.13716" aria-label="JaxAHT paper">Paper</a> /
+            <a href="https://larg.github.io/jax-aht/" aria-label="JaxAHT project">Project</a> /
+            <a href="https://github.com/LARG/jax-aht" aria-label="JaxAHT code">Code</a>
+          </div>
+        </li>
+
+        <li>
+          <a href="https://arxiv.org/abs/2603.12596">
+            Optimize Wider, Not Deeper: Consensus Aggregation for Policy Optimization
+          </a>
+          <div>
+            2026 <span>·</span>
+            <a href="https://arxiv.org/abs/2603.12596" aria-label="Optimize Wider, Not Deeper paper">Paper</a>
+          </div>
+        </li>
+
+        <li>
+          <a href="https://arxiv.org/abs/2504.12568">
+            Evolutionary Policy Optimization
+          </a>
+          <div>
+            GECCO Companion 2025 <span>·</span>
+            <a href="https://arxiv.org/abs/2504.12568" aria-label="Evolutionary Policy Optimization paper">Paper</a>
+          </div>
+        </li>
+
+      </ol>
+
+      <a class="all-papers" href="publications.html">All publications →</a>
+
     </div>
-    -->
   </main>
 
   <footer>
-    <p>&copy; <span id="year"></span> lain mustafaoglu (zelal su mustafaoglu) </p>
+    <p>&copy; <span id="year"></span> Lain Su Mustafaoglu</p>
   </footer>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
+
 </body>
 </html>
